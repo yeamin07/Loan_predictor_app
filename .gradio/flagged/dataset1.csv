@@ -1,0 +1,5 @@
+Gender,Married,Dependents,Education,Self_Employed,ApplicantIncome,CoapplicantIncome,LoanAmount,Loan_Amount_Term,Credit_History,Property_Area,output,timestamp
+Male,No,3+,Not Graduate,No,10000,10000,10000,360,0,Urban,,2026-01-17 16:42:00.255060
+Male,No,3+,Not Graduate,No,10000,10000,10000,360,0,Urban,,2026-01-17 16:42:52.365112
+Male,No,3+,Not Graduate,No,10000,10000,10000,360,0,Urban,,2026-01-17 16:42:55.099564
+Male,No,1,Not Graduate,No,1843984,13892483,43984,360,1,Urban,Yes,2026-01-17 16:53:46.878061
